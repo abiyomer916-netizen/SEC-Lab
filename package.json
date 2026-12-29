@@ -1,0 +1,26 @@
+{
+  "name": "sec-lab",
+  "version": "1.0.0",
+  "description": "This is my first GitHub project.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kua-University/SEC-Lab.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kua-University/SEC-Lab/issues"
+  },
+  "homepage": "https://github.com/kua-University/SEC-Lab#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1"
+  }
+}
